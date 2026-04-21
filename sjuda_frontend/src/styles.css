@@ -1,0 +1,381 @@
+src/App.jsx
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f0f0f0;
+  color: #222;
+  margin: 0;
+}
+
+/* Estilo contenedor general */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 80px); /* ajusta según tu Navbar */
+  overflow: hidden;
+  background: #000;
+}
+
+.hero img.hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.95),
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0)
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  height: 100%;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-text:not(.hero-title){
+  width: 50%;
+  color: white;
+} 
+.hero-title {
+  font-size: 70px;
+  font-weight: bold;
+  font-family: "Rajdhani", sans-serif;
+}
+
+.hero-subtitle {
+  font-size: 25px;
+  color: #ce1616be;
+  font-family: "Rajdhani", sans-serif;
+}
+
+.hero-sub{
+  font-family: "Poppins", sans-serif;
+  color:ghostwhite;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-content {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 36px !important;
+  }
+}
+
+
+
+/* Enlaces */
+a {
+  text-decoration: none;
+  color: #333;  
+}
+
+a:hover {
+  color: #0077ff;
+}
+
+.caja {
+  background-color: #d8d8d8;
+  padding: 40px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: justify;
+  border-top: 6px solid #790f0f;
+  border-radius: 10px;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+}
+
+.footer{
+  background-color: #d8d8d8;
+  padding: 40px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: justify;
+  border-top: 6px solid #790f0f;
+  border-radius: 15px 15px 0 0;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+
+}
+.logo{
+  width: 5%;
+}
+
+.nav-home{
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: nowrap;
+  width: 50%;
+}
+.nav-home h1 {
+  margin: 0;            /* 👈 MUY IMPORTANTE */
+  line-height: 1;
+  text-align: center;   /* 👈 evita que el texto “baje” */
+  font-size: 18px;
+  font-weight: bold;
+}
+.link{
+  display: flex;
+  margin: 0;            /* 👈 MUY IMPORTANTE */
+  line-height: 1;
+  text-align: center;   /* 👈 evita que el texto “baje” */
+  gap: 10px;
+  align-items: center;
+}
+.contact{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+.wendy-one-regular {
+  font-family: "Wendy One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bakbak-one-regular {
+  font-family: "Bakbak One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.asset-regular {
+  font-family: "Asset", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tinos-regular {
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tinos-bold {
+  font-family: "Tinos", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.tinos-regular-italic {
+  font-family: "Tinos", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.tinos-bold-italic {
+  font-family: "Tinos", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.oswald-regular{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.edu-sa-hand{
+  font-family: "Edu SA Hand", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.playwrite-in-guides-regular {
+  font-family: "Playwrite IN Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.great-vibes-regular {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.rajdhani-light {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.rajdhani-regular {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rajdhani-medium {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.rajdhani-semibold {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.rajdhani-bold {
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.sub {
+  color: #626262;
+}
+
+.cardZoom {
+  overflow: hidden; /* IMPORTANTE */
+}
+
+.zoomImg {
+  width: 200px;
+  margin-top: 40px;
+  transition: transform 0.4s ease;
+}
+
+.cardZoom:hover .zoomImg {
+  transform: scale(1.15);
+}
+.beneficios-title {
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.beneficios-sub {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.beneficios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.cardZoom {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.zoomImg {
+  width: 150px;
+  margin-top: 20px;
+  transition: transform 0.4s ease;
+}
+
+.cardZoom:hover .zoomImg {
+  transform: scale(1.15);
+}
+p{
+  font-family: "Poppins", sans-serif;
+  text-align: justify;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  .caja {
+    padding: 20px;
+    border-radius: 6px;
+  }
+
+  /* Flex en columna en móvil */
+  div[style*="display: flex"] {
+    flex-direction: column !important;
+    gap: 20px;
+  }
+
+  /* Texto */
+  p {
+    width: 100% !important;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  /* Imágenes */
+  img:not(.logo) {
+    width: 100% !important;
+    max-width: 280px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  h1, h2, h3 {
+    text-align: center;
+  }
+  .logo{
+    width: 10%;
+  }
+  .nav{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+}
+
+
+
